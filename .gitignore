@@ -1,0 +1,36 @@
+# Secrets: never commit tokens, keys, kubeconfigs or account details
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kubeconfig*
+*.kubeconfig
+secrets/
+*.tfstate
+*.tfstate.*
+
+# Model weights and caches (large, and public elsewhere)
+models/
+hf-cache/
+.cache/
+*.safetensors
+*.gguf
+*.pt
+*.ckpt
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# OS and editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local-only: the working plan and personal notes, and article drafts until published
+docs/tmp/
+drafts/*
+!drafts/.gitkeep
